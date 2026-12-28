@@ -46,4 +46,4 @@
 
 ## Connect with Me
 Email : handikaptm@gmail.com
-LinkedIn : linkedin.com/handikapratama1
+LinkedIn : www.linkedin.com/handikapratama1
