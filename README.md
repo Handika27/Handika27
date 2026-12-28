@@ -41,6 +41,7 @@
 - **[MVP Budget Visualizer](https://handika27.github.io/MVP-Budged-Visualizer/)** — Web app for tracking expenses and visualizing budgets
 - **[To-Do List Life Dashboard](https://github.com/Handika27/To-Do-List-Life-Dashboard)** — Clean client-side productivity dashboard with Pomodoro timer
 
+<!-- update -->
 ---
 
 ## 📬 Connect with Me
