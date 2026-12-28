@@ -1,50 +1,48 @@
-# Hi 👋 I'm Handika Pratama 
+<div align="center">
+  <img src="./assets/profile-header.svg" alt="Handika Pratama Header" width="100%" />
+</div>
 
-I'm an Information Technology student at Universitas Amikom Purwokerto and an academic practicum assistant. I have a strong passion for blending software development with creative UI/UX design.
+<br />
 
-### 🔭 About Me
-- I’m currently focused on IT Governance, Project Management, Web and Software Development.
-- 🤝 I actively enjoy taking on roles as both a programmer, designer, and project management.
-- 💬 Ask me about software testing, UI/UX design, or how to build a clean Life Dashboard!
-
-### 🛠️ Tech Stack & Tools
-
-**Languages & Frameworks:**
-<br/>
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white)
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=c-sharp&logoColor=white)
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-
-**Design & Multimedia:**
-<br/>
-![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
-![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white)
-![Adobe After Effects](https://img.shields.io/badge/adobe%20after%20effects-%2300005B.svg?style=for-the-badge&logo=adobe%20after%20effects&logoColor=white)
-
-**Data & Analytics:**
-<br/>
-![SPSS](https://img.shields.io/badge/SPSS-blue?style=for-the-badge)
-![Orange Data Mining](https://img.shields.io/badge/Orange%20Data%20Mining-orange?style=for-the-badge)
+## 👋 About Me
+- 🎓 Information Technology student at **Universitas Amikom Purwokerto** & former Praktikum Assistant.
+- 🎯 Focused on **Web Development**, **UI/UX Design**, **Software Quality Assurance**, and **Project Management**.
+- ⚡ Blending clean engineering with crisp, functional interfaces (currently loving **Neo-Brutalism**!).
 
 ---
 
-### 📂 Featured Projects
-Here are some of my recent works:
+## 🛠️ Tech Stack & Tools
 
-* **[To-Do List Life Dashboard](https://github.com/Handika27/To-Do-List-Life-Dashboard)** - A clean, client-side productivity dashboard featuring a Pomodoro timer and task management.
-* **[MVP Budget Visualizer](https://github.com/Handika27/CodingCamp-3August26-handikapratama)** - A web application for tracking expenses and visualizing budgets.
-* **[Klinik App](https://github.com/Handika27/klinik-app)** - Desktop-based clinic management system project.
+**Languages & Frameworks**  
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-74c0fc?style=for-the-badge&logo=css3&logoColor=111111)
+![JavaScript](https://img.shields.io/badge/JavaScript-ffd43b?style=for-the-badge&logo=javascript&logoColor=111111)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ff922b?style=for-the-badge&logo=openjdk&logoColor=111111)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-69db7c?style=for-the-badge&logo=playwright&logoColor=111111)
+
+**Design & Multimedia**  
+![Figma](https://img.shields.io/badge/Figma-f783ac?style=for-the-badge&logo=figma&logoColor=111111)
+![Photoshop](https://img.shields.io/badge/Photoshop-74c0fc?style=for-the-badge&logo=adobephotoshop&logoColor=111111)
+![After Effects](https://img.shields.io/badge/After_Effects-9775fa?style=for-the-badge&logo=adobeaftereffects&logoColor=white)
+![Blender](https://img.shields.io/badge/Blender-ff922b?style=for-the-badge&logo=blender&logoColor=111111)
 
 ---
 
-### 📫 Connect with Me
-<a href="mailto:handikatama003@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-</a>
-<a href="https://linkedin.com/in/handikapratama1">
-  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
+## 🚀 Featured Projects
+
+<div align="center">
+  <img src="./assets/profile-projects.svg" alt="Featured Projects" width="100%" />
+</div>
+
+- 🌤️ **[Purwokerto Sky Mood](https://github.com/Handika27/Purwokerto-Sky-Mood)** — Live weather & climate archive ([Try Live](https://handika27.github.io/Purwokerto-Sky-Mood/))
+- 🗂️ **[Daily Vocab Cards](https://github.com/Handika27/daily-vocab-cards)** — Daily EN/JA/ZH flashcards ([Try Live](https://handika27.github.io/daily-vocab-cards/))
+- 💰 **[MVP Budget Visualizer](https://handika27.github.io/MVP-Budged-Visualizer/)** — Web app for tracking expenses and visualizing budgets
+- ✅ **[To-Do List Life Dashboard](https://github.com/Handika27/To-Do-List-Life-Dashboard)** — Clean client-side productivity dashboard with Pomodoro timer
+
+---
+
+## 📬 Connect with Me
+[![Email](https://img.shields.io/badge/Email-handikaptm@gmail.com-ffd43b?style=for-the-badge&logo=gmail&logoColor=111111)](mailto:handikaptm@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Handika_Pratama-74c0fc?style=for-the-badge&logo=linkedin&logoColor=111111)](https://www.linkedin.com/)
