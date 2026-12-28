@@ -44,6 +44,6 @@
 <!-- update -->
 ---
 
-## 📬 Connect with Me
-[![Email](https://img.shields.io/badge/Email-handikaptm@gmail.com-ffd43b?style=for-the-badge&logo=gmail&logoColor=111111)](mailto:handikaptm@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Handika_Pratama-74c0fc?style=for-the-badge&logo=linkedin&logoColor=111111)](https://www.linkedin.com/)
+## Connect with Me
+Email : mailto:handikaptm@gmail.com
+LinkedIn : https://www.linkedin.com/handikapratama1
