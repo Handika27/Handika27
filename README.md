@@ -4,7 +4,7 @@
 
 <br />
 
-## 👋 About Me
+## 👋 About Me | Handika Pratama
 - Information Technology student at **Universitas Amikom Purwokerto** & former Praktikum Assistant.
 - Focused on **Web Development**, **UI/UX Design**, **Software Quality Assurance**, and **Project Management**.
 - Blending clean engineering with crisp, functional interfaces (currently loving **Neo-Brutalism**!).
